@@ -1,0 +1,2 @@
+The interface between `xcq-executor` and polkavm program is: `(ptr: *u8, length: u32) -> u64`. It takes a pointer to an u8 array and its length as an argument. This u8 array is expected to be the SCALE encoded parameters of the function as defined in the trait. The return value is an u64 that represents `length << 32 | pointer of an u8 array`. This return value u8 array contains the SCALE encoded return value as defined by the trait function.
+This convention is the same as [sp_api](https://paritytech.github.io/polkadot-sdk/master/sp_api/index.html#how-does-it-work)
