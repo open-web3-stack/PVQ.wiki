@@ -4,13 +4,15 @@
 
 ### Make APIs more ergonomic
 
-| Feature | Host Side | Guest Side |
-|----------|----------|----------|
-| Feature Discovery  | `hasExtension` in `ExtensionCore`   | prelude APIs(1)  |
-| Passing input data   | Reading the extension methods set and query the runtime metadata to construct input data  | generate a set of used extension methods when compiling or embed the information in blob|
-| Decoding single method call results | - | Decode it in guest   |
+| Feature | Host Side | Guest Side | Frontend
+|----------|----------|----------| ------ | 
+| Feature Discovery  | `hasExtension` in `ExtensionCore`   | prelude APIs(1)  | - |
+| Passing input data   | Reading the extension methods set and query the runtime metadata to construct input data | generate a set of used extension methods when compiling or embed the information in blob | same as host side(2)  |
+| Decoding single method call result | - | decode it (where does the type information come from) |-|
+| Display XCQ result | Query the metadata and decode | - | same as host side(2) | 
 
 (1) means every guest program will have this api
+(2) means we can do it either in guest side(Rust API) or frondend side(js/ts API)
 
 Example: 
 ```rust
