@@ -1,0 +1,1 @@
+- Generate extension quickly from a pallet definition?
