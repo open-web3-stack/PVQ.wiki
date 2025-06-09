@@ -2,7 +2,7 @@
 
 `extension_fns`:
 Check if the program is compatible with the current chain:
-Chains exposes supported extensions via `pvq-extension-core`, while front-end codes use the metadata and a prebuilt check program to run checks.
+In offchain scenarios: RuntimeAPI exposes the extension metadata; In XCM scenarios, we can use a pvq program that has the check logic to interact with `pvq-extension-core` to do compatibility checks.
 
 `entrypoints`:
 Multiple entrypoints function of a pvq program.
