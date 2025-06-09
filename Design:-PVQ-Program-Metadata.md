@@ -8,6 +8,7 @@ Chains exposes supported extensions via `pvq-extension-core`, while front-end co
 Multiple entrypoints function of a pvq program.
 
 ### Example metadata
+```json
 {
     "types": {
         "types": [
@@ -93,3 +94,4 @@ Multiple entrypoints function of a pvq program.
         "output": 3
     }
 }
+```
